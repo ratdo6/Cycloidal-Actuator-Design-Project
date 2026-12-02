@@ -416,13 +416,17 @@
         "uuid": "62991ddf-a4d1-4993-a8d9-ef67357027f9"
       }
     ],
-    "used_designators": "U1",
+    "used_designators": "#PWR1-2,J1,U1",
     "variants": []
   },
   "sheets": [
     [
       "62991ddf-a4d1-4993-a8d9-ef67357027f9",
       "Root"
+    ],
+    [
+      "68786f91-c825-4537-ac4c-a0dfa706f6ce",
+      "Power"
     ]
   ],
   "text_variables": {},
